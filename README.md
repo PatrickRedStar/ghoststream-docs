@@ -1,6 +1,6 @@
 # ghoststream-docs
 
-Public documentation site for [GhostStream](https://patrickredstar.github.io/ghoststream-docs/).
+Public documentation site for [GhostStream](https://ghoststream-vpn.github.io/ghoststream-docs/).
 
 Hosted via GitHub Pages.
 
