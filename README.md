@@ -1,6 +1,6 @@
 # ghoststream-docs
 
-Public documentation site for [GhostStream](https://ghoststream-vpn.github.io/ghoststream-docs/).
+Public documentation site for [GhostStream](https://ghoststream-vpn.github.io/).
 
 Hosted via GitHub Pages.
 
@@ -16,4 +16,4 @@ Edit the HTML files directly. Push to `main` to publish.
 
 ## Contact
 
-Kurkin803@mail.ru
+Kurkin801@mail.ru
